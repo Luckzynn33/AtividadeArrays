@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filmes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Lista de filmes</h1>
+
+    <input type="text" id="filmeInput" placeholder="Digte um filme">
+    <div>
+    <button class="add" onclick="adicionarFilme()">Adicionar</button>
+    <button class="remove" onclick="removerUltimo()">Remover</button>
+    <button class="action" onclick="adicionarInicio()">Adicionar no início</button>
+    <button class="action" onclick="removerInicio()">Remover no início</button>
+    <button class="action" onclick="removerPosicao()">Remover posição 1</button>
+    <button class="action" onclick="adicionarPosicao()">Adicionar posição 1</button>
+    </div>
+    <ul id="lista">
+
+    </ul>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
